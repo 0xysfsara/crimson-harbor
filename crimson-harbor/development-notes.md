@@ -1,4 +1,4 @@
 # crimson-harbor
 
-Development progress: step 6 of 7.
+Development progress: step 7 of 7.
 Language: javascript.
